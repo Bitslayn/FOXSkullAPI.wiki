@@ -1,11 +1,15 @@
 When a skull has been initialized, it can be indexed via the item or block that created it, the block position if it is a placed skull, or its UUID. UUIDs are randomly generated when a skull is initialized.
 
+> [!WARNING]
+> You always want to nil check when indexing skulls as they could be removed at any time
+
 Skulls can be indexed from the `skulls` table returned to you when you require the API:
 
 ```lua
 -- Do not copy this snippet
 
 local skulls = require("SkullAPI/module")
+local skull = skulls[vec(0, 0, 0)]
 ```
 
 ## Indexing by BlockState/ItemStack
