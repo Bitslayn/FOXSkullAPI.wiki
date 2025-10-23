@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This page is incomplete! Please keep this in mind when reading
+
 When a skull has been initialized, it can be indexed via the item or block that created it, the block position if it is a placed skull, or its UUID. UUIDs are randomly generated when a skull is initialized.
 
 > [!WARNING]
