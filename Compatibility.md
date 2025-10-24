@@ -2,6 +2,7 @@ FOXSkullAPI has many features which push the capabilities of Figura and Minecraf
 
 **DO NOT HARASS PALADIN ABOUT THESE ISSUES!!!** They will be fixed when they are fixed! This only exists so that you know they are in the process of being fixed.
 # Issues
+This is not a complete list of issues, and only includes the issues I've discovered. If I'm lucky enough, all skull related issues will be fixed by the time 0.1.6 is released, or they're small enough to patch in SkullAPI itself.
 
 | Issue                                                     | Reason                                                                                                                     |                    Resolution                    |  Affects Versions  |                             Fixed                             |
 | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------: | :----------------: | :-----------------------------------------------------------: |
