@@ -30,6 +30,6 @@
 
 ## Useful Links
 
-- [Repository](https://github.com/Bitslayn/FOXSkullAPI)
-- [Downloads](https://github.com/Bitslayn/FOXSkullAPI/releases)
-- [Figura Documentation](https://figura-wiki.pages.dev/)
+- [Figura Wiki](https://figura-wiki.pages.dev/)
+- [VSCode Docs](https://github.com/GrandpaScout/FiguraRewriteVSDocs)
+- [FIGS!!!!](https://applejuiceyy.github.io/figs/)
