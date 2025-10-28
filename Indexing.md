@@ -16,11 +16,6 @@ local originSkull = skulls[vec(0, 0, 0)]
 `skulls[<key: string|BlockState|ItemStack|Vector3>]` - A skull can be indexed by numerous types, and any one skull can be indexed by multiple types. A string UUID can be used as the key which is preferred.
 ## Indexing example (BlockStates and ItemTasks)
 
-> [!NOTE]
-> When you index by a BlockState, you will be given a `FOXSkull.block`
->
-> For ItemStacks, you are given a `FOXSkull.item` instead
-
 It is quite rare to come into a situation where you'd need to index a skull by its `BlockState` or `ItemStack`, but it is possible nonetheless. Cases where you'd actually need to do so are when you:
 
 * Are using a patpat script such as AuriaPat, BunnyPat, SlymePat, or MatPat- I mean FOXPat
