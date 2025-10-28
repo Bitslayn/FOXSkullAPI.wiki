@@ -6,25 +6,25 @@
 
 ## Guides
 
-- [Dummy Skulls](guides/Dummy-Skulls)
-- [Events](guides/Events)
-- [Indexing](guides/Indexing)
-- [Models](guides/Models)
-- [Outlines](guides/Outlines)
-- [Variables](guides/Variables)
+- [Dummy Skulls](guides-Dummy-Skulls)
+- [Events](guides-Events)
+- [Indexing](guides-Indexing)
+- [Models](guides-Models)
+- [Outlines](guides-Outlines)
+- [Variables](guides-Variables)
 
 ---
 
 ## Classes
 
-- [FOXSkull](classes/FOXSkull)
-- [FOXSkullAPI](classes/FOXSkullAPI)
+- [FOXSkull](classes-FOXSkull)
+- [FOXSkullAPI](classes-FOXSkullAPI)
 
 ---
 
 ## Misc
 
-- [Issues](misc/Issues)
+- [Issues](misc-Issues)
 
 ---
 
