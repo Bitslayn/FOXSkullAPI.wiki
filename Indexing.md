@@ -3,6 +3,8 @@ When a skull has been initialized, it can be indexed via the item or block that 
 > [!WARNING]
 > As with indexing anything, a nil check is required when indexing skulls as they can be removed at any time
 
+# General Indexing
+
 Skulls can be indexed from the `skulls` table returned to you when you require the API:
 
 ```lua
@@ -14,7 +16,7 @@ local originSkull = skulls[vec(0, 0, 0)]
 `require(<module: string>)` - The API is required and stored into a local variable `skulls`. This is how you access the API and you only ever need one require for each Lua script you write that needs to access FOXSkullAPI.
 
 `skulls[<key: string|BlockState|ItemStack|Vector3>]` - A skull can be indexed by numerous types, and any one skull can be indexed by multiple types. A string UUID can be used as the key which is preferred.
-## Indexing example (BlockStates and ItemTasks)
+# Indexing Specifics
 
 It is quite rare to come into a situation where you'd need to index a skull by its `BlockState` or `ItemStack`, but it is possible nonetheless. Cases where you'd actually need to do so are when you:
 
