@@ -1,5 +1,7 @@
 # FOXSkullAPI Wiki
 
+![Test](https://github.com/Bitslayn/FOXSkullAPI/wiki/images/Background.png)
+
 [Home](Home)
 
 ---
