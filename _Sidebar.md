@@ -7,18 +7,18 @@
 ## Guides
 
 - [Dummy Skulls](guides-Dummy-Skulls)
-- [Events](guides-Events)
+- [Events](guides-Events) WIP
 - [Indexing](guides-Indexing)
-- [Models](guides-Models)
-- [Outlines](guides-Outlines)
-- [Variables](guides-Variables)
+- [Models](guides-Models) WIP
+- [Outlines](guides-Outlines) WIP
+- [Variables](guides-Variables) WIP
 
 ---
 
 ## Classes
 
-- [FOXSkull](classes-FOXSkull)
-- [FOXSkullAPI](classes-FOXSkullAPI)
+- [FOXSkull](classes-FOXSkull) WIP
+- [FOXSkullAPI](classes-FOXSkullAPI) WIP
 
 ---
 
