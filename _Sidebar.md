@@ -1,8 +1,8 @@
+![Thumb](https://github.com/Bitslayn/FOXSkullAPI/wiki/images/thumb.png)
+
 # FOXSkullAPI Wiki
 
 [Home](Home)
-
-![Thumb](https://github.com/Bitslayn/FOXSkullAPI/wiki/images/thumb.png)
 
 ---
 
