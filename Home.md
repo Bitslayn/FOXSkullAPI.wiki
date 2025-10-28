@@ -2,7 +2,7 @@
 
 It aims to make skull modeling, rendering, and behavior control simple while remaining compatible with all Minecraft versions supported by Figura.
 
-You can view the compatibility chart [here](Compatibility)
+You can view the compatibility chart [here](resources/Issues)
 
 # Features
 
