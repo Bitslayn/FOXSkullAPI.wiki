@@ -9,7 +9,7 @@
 
 ## Guides
 
-* [Dummy Skulls](guides/Dummy-Skulls)
+* [Dummy Skulls](https://github.com/Bitslayn/FOXSkullAPI/wiki/guides/Dummy-Skulls)
 * [Events](guides-Events) WIP
 * [Indexing](guides-Indexing)
 * [Models](guides-Models) WIP
