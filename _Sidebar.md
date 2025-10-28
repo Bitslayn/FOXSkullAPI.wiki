@@ -2,36 +2,31 @@
 
 # FOXSkullAPI Wiki
 
-[Home](Home)
+* [Home](Home)
+* [Issues](Issues)
 
 ---
 
 ## Guides
 
-- [Dummy Skulls](guides-Dummy-Skulls)
-- [Events](guides-Events) WIP
-- [Indexing](guides-Indexing)
-- [Models](guides-Models) WIP
-- [Outlines](guides-Outlines) WIP
-- [Variables](guides-Variables) WIP
+* [Dummy Skulls](guides/Dummy-Skulls)
+* [Events](guides-Events) WIP
+* [Indexing](guides-Indexing)
+* [Models](guides-Models) WIP
+* [Outlines](guides-Outlines) WIP
+* [Variables](guides-Variables) WIP
 
 ---
 
 ## Classes
 
-- [FOXSkull](classes-FOXSkull) WIP
-- [FOXSkullAPI](classes-FOXSkullAPI) WIP
-
----
-
-## Misc
-
-- [Issues](misc-Issues)
+* [FOXSkull](classes-FOXSkull) WIP
+* [FOXSkullAPI](classes-FOXSkullAPI) WIP
 
 ---
 
 ## Useful Links
 
-- [Figura Wiki](https://figura-wiki.pages.dev/)
-- [VSCode Docs](https://github.com/GrandpaScout/FiguraRewriteVSDocs)
-- [FIGS!!!!](https://applejuiceyy.github.io/figs/)
+* [Figura Wiki](https://figura-wiki.pages.dev/)
+* [VSCode Docs](https://github.com/GrandpaScout/FiguraRewriteVSDocs)
+* [FIGS!!!!](https://applejuiceyy.github.io/figs/)
