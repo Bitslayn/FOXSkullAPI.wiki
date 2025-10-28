@@ -1,4 +1,4 @@
-FOXSkullAPI has many features which push the capabilities of Figura and Minecraft. This table shows all the issues, which ones were fixed (in 0.1.6), and what issues still exist. Please note that this table includes issues that may or may not be fixable from within FOXSkullAPI itself.
+**FOXSkullAPI** has many features which push the capabilities of Figura and Minecraft. This table shows all the issues, which ones were fixed (in 0.1.6), and what issues still exist. Please note that this table includes issues that may or may not be fixable from within FOXSkullAPI itself.
 
 **DO NOT HARASS PALADIN ABOUT THESE ISSUES!!!** They will be fixed when they are fixed! This only exists so that you know they are in the process of being fixed.
 # Issues
