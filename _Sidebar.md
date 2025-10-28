@@ -1,7 +1,6 @@
+# FOXSkullAPI Wiki
+
 [Home](Home)
-[Repository](https://github.com/Bitslayn/FOXSkullAPI)
-[Downloads](https://github.com/Bitslayn/FOXSkullAPI/releases)
-[Figura Documentation](https://figura-wiki.pages.dev/)
 
 ---
 
@@ -23,6 +22,14 @@
 
 ---
 
-## Resources
+## Misc
 
 - [Issues](misc/Issues)
+
+---
+
+## Useful Links
+
+- [Repository](https://github.com/Bitslayn/FOXSkullAPI)
+- [Downloads](https://github.com/Bitslayn/FOXSkullAPI/releases)
+- [Figura Documentation](https://figura-wiki.pages.dev/)
